@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#060608"/>
+  <defs>
+    <linearGradient id="silverPlate" x1="80" y1="50" x2="432" y2="462" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="crimsonCore" x1="160" y1="120" x2="352" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF1E38"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <path d="M256 56L416 124V246C416 344 348 424 256 456C164 424 96 344 96 246V124L256 56Z" fill="#0D0E13" stroke="url(#silverPlate)" stroke-width="20"/>
+  <path d="M256 116L352 162V246C352 308 310 362 256 386C202 362 160 308 160 246V162L256 116Z" fill="url(#crimsonCore)"/>
+  <path d="M256 168L288 250L256 332L224 250L256 168Z" fill="#F8FAFC"/>
+</svg>

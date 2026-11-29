@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS FF — Free Fire Digital Store",
+  "description": "Premium dark-themed Free Fire digital products marketplace with Razorpay payments, atomic activation-key delivery, MediaFire link management, and developer console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
